@@ -15,7 +15,7 @@ How the data set is measured:
 
 1. Select reliable APs, ignore measured values from remaining APs/hotspots
 2. Measure RSS values from APs at several locations in the building
-3. Measurement is performed for a predefined time (30 seconds) for consistency of measurements, and the average value is calculated and stored on the radio map.
+3. Measurement is performed for a predefined time for consistency of measurements, and the average value is calculated and stored on the radio map.
 
 Experimental setup:
 
