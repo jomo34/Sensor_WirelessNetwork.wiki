@@ -5,5 +5,5 @@ Explore wifi based indoor positioning System open source
 2. https://github.com/ajnas/WiFiPS
 3. https://github.com/valentecaio/WifiIndoorPositioningSystem
 
-Considering the application driving method, Wi-Fi sensing method, and database, 
+Considering the application driving method, Wi-Fi sensing method, algorithm, and database, 
 we decided to proceed with the development based on the second open source
